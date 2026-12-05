@@ -1,0 +1,9 @@
+model,params_M,gflops,ms_per_img_bs1,img_per_s_bs32
+AlexNet,57.5,0.71,2.62,1800.9
+VGG19,140.06,19.63,32.726,65.8
+DenseNet121,7.08,2.86,16.404,184.9
+EfficientViT-B2,22.08,1.6,14.747,221.0
+ConvNeXt-Tiny,27.91,4.47,11.167,114.1
+ConvNeXt-Tiny + ECA,27.91,4.47,12.012,113.0
+ConvNeXt-Tiny + SE,28.3,4.47,11.753,113.3
+ConvNeXt-Tiny + CBAM,28.3,4.47,14.039,111.5

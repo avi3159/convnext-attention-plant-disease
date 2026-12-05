@@ -1,0 +1,9 @@
+# Versions used for the reported results (WSL2 under Windows 11, NVIDIA T1000 8 GB, CUDA 11.8)
+torch==2.7.1
+torchvision
+timm==1.0.22
+numpy
+scikit-learn
+matplotlib
+pillow
+# code/reproduce_ablation.py needs only numpy

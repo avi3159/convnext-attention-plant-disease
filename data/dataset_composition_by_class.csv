@@ -1,0 +1,121 @@
+plant,class,images,laboratory_images,field_images,field_pct
+Alstonia,Alstonia Scholaris Diseased,254,254,0,0.0
+Alstonia,Alstonia Scholaris Healthy,179,179,0,0.0
+Apple,Apple Apple Scab,1739,1000,739,42.5
+Apple,Apple Black Rot,1000,1000,0,0.0
+Apple,Apple Cedar Apple Rust,2251,1000,1251,55.6
+Apple,Apple Healthy,2780,1645,1135,40.8
+Apple,Apple Powdery,500,0,500,100.0
+Apricot,Apricot Diseased,184,184,0,0.0
+Apricot,Apricot Healthy,86,86,0,0.0
+Arjun,Arjun Diseased,232,232,0,0.0
+Arjun,Arjun Healthy,220,220,0,0.0
+Bael,Bael Diseased,118,118,0,0.0
+Basil,Basil Healthy,148,148,0,0.0
+Blueberry,Blueberry Healthy,1615,1502,113,7.0
+Brinjal,Brinjal Aphids,100,0,100,100.0
+Brinjal,Brinjal Cercospora Leaf Spot,22,0,22,100.0
+Brinjal,Brinjal Healthy,47,0,47,100.0
+Cardamom,Cardamom Blight,280,280,0,0.0
+Cardamom,Cardamom Healthy,781,0,781,100.0
+Cardamom,Cardamom Phylosticta Leaf Spot,663,0,663,100.0
+Cassava,Cassava Bacterial Blight,1219,0,1219,100.0
+Cassava,Cassava Brown Streak Disease,2174,0,2174,100.0
+Cassava,Cassava Green Mite,1479,0,1479,100.0
+Cassava,Cassava Healthy,1100,0,1100,100.0
+Cassava,Cassava Mosaic Disease,3458,0,3458,100.0
+Castor bean,Caster Bean Alternaria Blight,129,0,129,100.0
+Castor bean,Caster Bean Cutworms,93,0,93,100.0
+Castor bean,Caster Bean Healthy,246,0,246,100.0
+Cherry,Cherry Healthy,1173,1121,52,4.4
+Cherry,Cherry Leaf Spot,95,95,0,0.0
+Cherry,Cherry Powdery Mildew,1052,1052,0,0.0
+Chilli,Chilli Healthy,100,0,100,100.0
+Chilli,Chilli Leaf Curl,83,0,83,100.0
+Chilli,Chilli Leaf Spot,100,0,100,100.0
+Chilli,Chilli Whitefly,100,0,100,100.0
+Chilli,Chilli Yellowish,100,0,100,100.0
+Chinar,Chinar Diseased,120,120,0,0.0
+Chinar,Chinar Healthy,103,103,0,0.0
+Citrus,Citrus Black Spot,190,165,25,13.2
+Citrus,Citrus Canker,241,148,93,38.6
+Citrus,Citrus Greening,220,200,20,9.1
+Citrus,Citrus Healthy,80,60,20,25.0
+Citrus,Citrus Melanose,13,3,10,76.9
+Citrus,Citrus Scab,15,12,3,20.0
+Coffee,Coffee Healthy,791,0,791,100.0
+Coffee,Coffee Red Spider Mite,167,0,167,100.0
+Coffee,Coffee Rust,602,0,602,100.0
+Corn,Corn Cercospora Leaf Spot Gray Leaf Spot,1066,1000,66,6.2
+Corn,Corn Common Rust,1305,1192,113,8.7
+Corn,Corn Healthy,1162,1162,0,0.0
+Corn,Corn Northern Leaf Blight,1191,1000,191,16.0
+Cotton,Cotton Alternaria Leaf Spot,341,0,341,100.0
+Cotton,Cotton Healthy,261,0,261,100.0
+Cotton,Cotton Leaf Reddening,86,0,86,100.0
+Cranberry,Cranberry Diseased,94,94,0,0.0
+Cranberry,Cranberry Healthy,118,118,0,0.0
+Cucumber,Cucumber Healthy,341,0,341,100.0
+Cucumber,Cucumber Ill,350,0,350,100.0
+Guava,Gauva Diseased,142,142,0,0.0
+Guava,Gauva Healthy,277,277,0,0.0
+Grape,Grape Black Rot,1244,1181,63,5.1
+Grape,Grape Esca (Black Measles),1383,1383,0,0.0
+Grape,Grape Healthy,1230,1178,52,4.2
+Grape,Grape Leaf blight (Isariopsis Leaf Spot),1076,1076,0,0.0
+Indian flat bean,Indian Flat Beans Cutworms,33,0,33,100.0
+Indian flat bean,Indian Flat Beans Healthy,378,0,378,100.0
+Indian flat bean,Indian Flat Beans Yellow Virus,403,0,403,100.0
+Jamun,Jamun Diseased,345,345,0,0.0
+Jamun,Jamun Healthy,279,279,0,0.0
+Jatropha,Jatropha Diseased,124,124,0,0.0
+Jatropha,Jatropha Healthy,133,133,0,0.0
+Lemon,Lemon Diseased,77,77,0,0.0
+Lemon,Lemon Healthy,159,159,0,0.0
+Long bean,Long Bean Healthy,408,0,408,100.0
+Mango,Mango Diseased,265,265,0,0.0
+Mango,Mango Healthy,170,170,0,0.0
+Okra,Okra Cutworm,225,0,225,100.0
+Okra,Okra Fungus,417,0,417,100.0
+Okra,Okra Healthy,141,0,141,100.0
+Okra,Okra Virus,56,0,56,100.0
+Orange,Orange Haunglongbing (Citrus Greening),5507,5507,0,0.0
+Peach,Peach Bacterial Spot,2297,2297,0,0.0
+Peach,Peach Healthy,1424,1295,129,9.1
+Pear,Pear Diseased,58,58,0,0.0
+Pear,Pear Healthy,170,170,0,0.0
+Bell pepper,Pepper Bell Bacterial Spot,1071,1000,71,6.6
+Bell pepper,Pepper Bell Healthy,1539,1477,62,4.0
+Pomegranate,Pomegranate Diseased,272,272,0,0.0
+Pomegranate,Pomegranate Healthy,287,287,0,0.0
+Pongamia,Pongamia Pinnata Diseased,276,276,0,0.0
+Pongamia,Pongamia Pinnata Healthy,322,322,0,0.0
+Potato,Potato Early Blight,2744,2631,113,4.1
+Potato,Potato Healthy,2020,2020,0,0.0
+Potato,Potato Late Blight,2539,2438,101,4.0
+Raspberry,Raspberry Healthy,1119,1024,95,8.5
+Rice,Rice Bacterial Leaf Blight,40,40,0,0.0
+Rice,Rice Brown Spot,40,40,0,0.0
+Rice,Rice Leaf Smut,40,40,0,0.0
+Soybean,Soybean Angular Leaf Spot,432,0,432,100.0
+Soybean,Soybean Healthy,5582,5090,492,8.8
+Soybean,Soybean Rust,436,0,436,100.0
+Squash,Squash Powdery Mildew,1964,1835,129,6.6
+Strawberry,Strawberry Healthy,1096,1048,48,4.4
+Strawberry,Strawberry Leaf Scorch,1109,1109,0,0.0
+Tomato,Tomato Bacterial Spot,2237,2127,110,4.9
+Tomato,Tomato Early Blight,1088,1000,88,8.1
+Tomato,Tomato Healthy,1654,1592,62,3.7
+Tomato,Tomato Late Blight,2020,1908,112,5.5
+Tomato,Tomato Leaf Mold,1091,1000,91,8.3
+Tomato,Tomato Septoria Leaf Spot,1922,1771,151,7.9
+Tomato,Tomato Spider Mites Two-spotted Spider Mite,1676,1676,0,0.0
+Tomato,Tomato Target Spot,1404,1404,0,0.0
+Tomato,Tomato Tomato Mosaic Virus,1054,1000,54,5.1
+Tomato,Tomato Tomato Yellow Leaf Curl Virus,5433,5357,76,1.4
+Walnut,Walnut Diseased,285,285,0,0.0
+Walnut,Walnut Healthy,93,93,0,0.0
+Wheat,Wheat Brown Rust,1128,0,1128,100.0
+Wheat,Wheat Healthy,1497,0,1497,100.0
+Wheat,Wheat Septoria Leaf Spot,97,0,97,100.0
+Wheat,Wheat Yellow Rust,1364,30,1334,97.8
