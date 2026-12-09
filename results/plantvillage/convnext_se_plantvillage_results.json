@@ -1,0 +1,23 @@
+{
+  "run": "convnext_se",
+  "attention": "se",
+  "seed": 42,
+  "params_M": 28.236,
+  "added_params": 387072,
+  "gflops": 4.47,
+  "latency_ms_per_image_bs1": 11.594,
+  "throughput_img_s_bs32": 112.9,
+  "best_val_acc": 99.82,
+  "best_epoch": 14,
+  "test": {
+    "n": 10884,
+    "accuracy": 99.88,
+    "macro_precision": 99.72,
+    "macro_recall": 99.77,
+    "macro_f1": 99.74
+  },
+  "test_clean": null,
+  "gpu": "NVIDIA T1000 8GB",
+  "torch": "2.7.1+cu118",
+  "timm": "1.0.22"
+}

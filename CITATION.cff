@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 title: >-
-  Code and data for "ECANeXt: A ConvNeXt Architecture with Efficient Channel Attention for
-  Accurate Plant Disease Classification on a Large and Diverse Dataset"
+  Code and data for "Attention-Enhanced ConvNeXt for Plant Disease Classification on a Large
+  and Diverse Dataset"
 message: >-
   If you use this code or data, please cite the paper. If you use the authors' field images,
   please also cite the KhetLeaf dataset, doi:10.5281/zenodo.22937994.
@@ -9,12 +9,13 @@ type: software
 license: MIT
 abstract: >-
   Training code for ConvNeXt-Tiny with ECA, SE and CBAM attention modules, per-image test-set
-  predictions of every run, dataset split and composition files, duplicate lists from the
+  predictions of all nine runs and of the PlantVillage run, dataset split and composition files, duplicate lists from the
   leakage audit, and a script that recomputes the ablation, McNemar tests and bootstrap intervals.
 keywords:
   - plant disease classification
   - ConvNeXt
   - channel attention
+  - squeeze-and-excitation
   - ablation study
   - reproducibility
 authors:
@@ -32,8 +33,8 @@ authors:
 preferred-citation:
   type: article
   title: >-
-    ECANeXt: A ConvNeXt Architecture with Efficient Channel Attention for Accurate Plant
-    Disease Classification on a Large and Diverse Dataset
+    Attention-Enhanced ConvNeXt for Plant Disease Classification on a Large and Diverse
+    Dataset
   year: 2026
   notes: >-
     Under review at the time of writing; add the journal, volume, issue, pages and DOI on

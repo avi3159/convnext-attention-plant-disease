@@ -1,0 +1,41 @@
+class,precision,recall,f1-score,support
+Apple___Apple_scab,1.0,1.0,1.0,126.0
+Apple___Black_rot,1.0,1.0,1.0,125.0
+Apple___Cedar_apple_rust,1.0,1.0,1.0,55.0
+Apple___healthy,1.0,1.0,1.0,329.0
+Blueberry___healthy,1.0,1.0,1.0,301.0
+Cherry___Powdery_mildew,1.0,1.0,1.0,211.0
+Cherry___healthy,1.0,0.9883720930232558,0.9941520467836257,172.0
+Corn___Cercospora_leaf_spot Gray_leaf_spot,0.98,0.9423076923076923,0.9607843137254902,104.0
+Corn___Common_rust,1.0,1.0,1.0,239.0
+Corn___Northern_Leaf_Blight,0.9701492537313433,0.9898477157360406,0.9798994974874372,197.0
+Corn___healthy,0.9957264957264957,1.0,0.9978586723768736,233.0
+Grape___Black_rot,1.0,1.0,1.0,236.0
+Grape___Esca_(Black_Measles),1.0,1.0,1.0,278.0
+Grape___Leaf_blight_(Isariopsis_Leaf_Spot),1.0,1.0,1.0,216.0
+Grape___healthy,1.0,1.0,1.0,86.0
+Orange___Haunglongbing_(Citrus_greening),1.0,1.0,1.0,1102.0
+Peach___Bacterial_spot,1.0,1.0,1.0,460.0
+Peach___healthy,0.9863013698630136,1.0,0.993103448275862,72.0
+"Pepper,_bell___Bacterial_spot",1.0,1.0,1.0,200.0
+"Pepper,_bell___healthy",1.0,0.9966216216216216,0.9983079526226735,296.0
+Potato___Early_blight,1.0,1.0,1.0,200.0
+Potato___Late_blight,1.0,1.0,1.0,200.0
+Potato___healthy,0.96875,1.0,0.9841269841269841,31.0
+Raspberry___healthy,1.0,1.0,1.0,75.0
+Soybean___healthy,1.0,1.0,1.0,1018.0
+Squash___Powdery_mildew,1.0,1.0,1.0,367.0
+Strawberry___Leaf_scorch,0.9955357142857143,1.0,0.9977628635346756,223.0
+Strawberry___healthy,1.0,1.0,1.0,92.0
+Tomato___Bacterial_spot,1.0,1.0,1.0,426.0
+Tomato___Early_blight,1.0,1.0,1.0,200.0
+Tomato___Late_blight,0.9973958333333334,1.0,0.9986962190352021,383.0
+Tomato___Leaf_Mold,1.0,1.0,1.0,191.0
+Tomato___Septoria_leaf_spot,1.0,1.0,1.0,355.0
+Tomato___Spider_mites Two-spotted_spider_mite,1.0,1.0,1.0,336.0
+Tomato___Target_Spot,1.0,1.0,1.0,282.0
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,1.0,1.0,1.0,1072.0
+Tomato___Tomato_mosaic_virus,1.0,1.0,1.0,76.0
+Tomato___healthy,1.0,0.9937304075235109,0.9968553459119497,319.0
+macro avg,0.9972068070247342,0.9976547244792663,0.9974091406284413,10884.0
+weighted avg,0.9988143783142106,0.9988055861815509,0.9988024767463992,10884.0
