@@ -28,17 +28,25 @@ authors:
     orcid: "https://orcid.org/0000-0001-7225-1878"
   - family-names: Pandya
     given-names: Deven
+    orcid: "https://orcid.org/0009-0006-1240-2199"
   - family-names: Sheth
     given-names: Ravi
+    orcid: "https://orcid.org/0009-0009-4010-9274"
 preferred-citation:
   type: article
   title: >-
     Attention-Enhanced ConvNeXt for Plant Disease Classification on a Large and Diverse
     Dataset
+  journal: AGRIS on-line Papers in Economics and Informatics
   year: 2026
-  notes: >-
-    Under review at the time of writing; add the journal, volume, issue, pages and DOI on
-    acceptance.
+  month: 12
+  volume: 18
+  issue: 4
+  start: 27
+  end: 39
+  issn: 1804-1930
+  doi: 10.7160/aol.2026.180403
+  url: "https://online.agris.cz/archive/2026/04/03"
   authors:
     - family-names: Chaudhari
       given-names: Avinash
@@ -48,8 +56,10 @@ preferred-citation:
       orcid: "https://orcid.org/0000-0001-7225-1878"
     - family-names: Pandya
       given-names: Deven
+      orcid: "https://orcid.org/0009-0006-1240-2199"
     - family-names: Sheth
       given-names: Ravi
+      orcid: "https://orcid.org/0009-0009-4010-9274"
 references:
   - type: data
     title: >-

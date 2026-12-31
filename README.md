@@ -2,9 +2,9 @@
 
 Supporting material for:
 
-> A. Chaudhari, K. Jani, D. Pandya and R. Sheth, "Attention-Enhanced ConvNeXt for Plant Disease Classification
-> on a Large and Diverse Dataset" (under review at *AGRIS on-line Papers in Economics and Informatics*; the
-> reference will be added on acceptance).
+> Chaudhari, A., Jani, K., Pandya, D. and Sheth, R. (2026) "Attention-Enhanced ConvNeXt for Plant Disease
+> Classification on a Large and Diverse Dataset", *AGRIS on-line Papers in Economics and Informatics*, Vol. 18,
+> No. 4, pp. 27-39. ISSN 1804-1930. DOI [10.7160/aol.2026.180403](https://doi.org/10.7160/aol.2026.180403).
 
 The paper compares three channel attention modules (ECA, SE and CBAM) inserted at the same position in ConvNeXt-Tiny,
 trained with one protocol over several random seeds and compared with paired significance tests. The proposed model,
@@ -108,3 +108,17 @@ See `requirements.txt`.
 
 Code: MIT licence (`LICENSE`). Data and prediction files: CC BY 4.0. Please cite the paper above, and the KhetLeaf
 dataset if you use the authors' images.
+
+```bibtex
+@article{chaudhari2026attention,
+  author  = {Chaudhari, Avinash and Jani, Kuntesh and Pandya, Deven and Sheth, Ravi},
+  title   = {Attention-Enhanced {ConvNeXt} for Plant Disease Classification on a Large and Diverse Dataset},
+  journal = {AGRIS on-line Papers in Economics and Informatics},
+  year    = {2026},
+  volume  = {18},
+  number  = {4},
+  pages   = {27--39},
+  issn    = {1804-1930},
+  doi     = {10.7160/aol.2026.180403}
+}
+```
